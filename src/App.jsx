@@ -27,6 +27,27 @@ function App() {
               >
                 <div className="flex justify-between items-center mb-6">
                   <h1 className="text-3xl font-bold text-neutral-800 tracking-tight">Task Dashboard</h1>
+                  <div className="hidden h-14 w-20 shrink-0 min-[480px]:block sm:h-20 sm:w-28" aria-hidden="true">
+                    <svg viewBox="0 0 112 80" className="h-full w-full">
+                      <circle cx="61" cy="40" r="29" fill="#f0f9ff" />
+                      <ellipse
+                        cx="61"
+                        cy="40"
+                        rx="43"
+                        ry="19"
+                        fill="none"
+                        stroke="#bae6fd"
+                        strokeWidth="1.5"
+                        transform="rotate(-24 61 40)"
+                      />
+                      <g transform="rotate(8 61 40)">
+                        <rect x="43" y="24" width="36" height="32" rx="9" fill="#ffffff" stroke="#7dd3fc" strokeWidth="1.5" />
+                        <path d="M51 34h17M51 40h12M51 46h8" stroke="#38bdf8" strokeLinecap="round" strokeWidth="2" />
+                      </g>
+                      <circle cx="88" cy="23" r="5" fill="#e879f9" />
+                      <circle cx="34" cy="56" r="3" fill="#0ea5e9" />
+                    </svg>
+                  </div>
                   {/* Stats will be displayed from TaskContext */}
                 </div>
                 
